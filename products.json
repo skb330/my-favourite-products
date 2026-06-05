@@ -1,0 +1,60 @@
+{
+  "storeName": "My Favourite Products",
+  "products": [
+    {
+      "id": "prod_001",
+      "name": "GlowSphere Ambient Light",
+      "description": "A beautiful color-changing spherical desk lamp featuring smart app control and dynamic synchronization with music.",
+      "price": 49.99,
+      "category": "Home Decor & Smart Lighting",
+      "rating": 4.8,
+      "stock": 42,
+      "imageUrl": "images/glow_sphere.png",
+      "affiliateUrl": "https://www.amazon.com/s?k=color+changing+ambient+spherical+light"
+    },
+    {
+      "id": "prod_002",
+      "name": "AeroGlide Ergonomic Mouse",
+      "description": "A sleek, futuristic vertical mouse designed to minimize wrist strain. Features silent clicks and adjustable DPI.",
+      "price": 59.99,
+      "category": "Office Electronics",
+      "rating": 4.6,
+      "stock": 18,
+      "imageUrl": "images/aeroglide_mouse.png",
+      "affiliateUrl": "https://www.amazon.com/s?k=ergonomic+vertical+mouse"
+    },
+    {
+      "id": "prod_003",
+      "name": "SoundWave ANC Headphones",
+      "description": "Matte black over-ear active noise-cancelling headphones. Deliver high-fidelity audio with 40-hour battery life.",
+      "price": 129.99,
+      "category": "Audio & Accessories",
+      "rating": 4.9,
+      "stock": 25,
+      "imageUrl": "images/soundwave_headphones.png",
+      "affiliateUrl": "https://www.amazon.com/s?k=active+noise+cancelling+headphones"
+    },
+    {
+      "id": "prod_004",
+      "name": "HydroPeak Smart Bottle",
+      "description": "A self-cleaning, vacuum-insulated stainless steel water bottle. Equipped with an LED temperature display cap.",
+      "price": 39.99,
+      "category": "Fitness & Lifestyle",
+      "rating": 4.5,
+      "stock": 55,
+      "imageUrl": "images/hydropeak_bottle.png",
+      "affiliateUrl": "https://www.amazon.com/s?k=self+cleaning+smart+water+bottle"
+    },
+    {
+      "id": "prod_005",
+      "name": "ZenDesk Bamboo Organizer",
+      "description": "A minimalist, eco-friendly wooden desk organizer featuring a built-in 15W wireless charging pad.",
+      "price": 34.99,
+      "category": "Office Organization",
+      "rating": 4.7,
+      "stock": 30,
+      "imageUrl": "images/zendesk_organizer.png",
+      "affiliateUrl": "https://www.amazon.com/s?k=bamboo+desk+organizer+with+wireless+charger"
+    }
+  ]
+}
