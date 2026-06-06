@@ -8,6 +8,9 @@ const PORT = process.env.PORT || 3000;
 // Enable JSON body parsing for API requests
 app.use(express.json());
 
+// Explicit static route handler for the images folder
+app.use('/images', express.static(path.join(__dirname, 'images')));
+
 // Serve static files (HTML, images)
 app.use(express.static(__dirname));
 
